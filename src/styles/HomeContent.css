@@ -1,0 +1,30 @@
+.content {
+    max-width: 900px;
+  }
+  
+  .section {
+    margin-bottom: 60px;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  
+  .section.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  .section h1, .section h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+  }
+  
+  .section ul {
+    padding-left: 20px;
+    list-style: disc;
+  }
+  
+  .section p {
+    color: #ccc;
+  }
+  

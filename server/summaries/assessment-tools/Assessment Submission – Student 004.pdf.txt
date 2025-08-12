@@ -1,0 +1,44 @@
+The document is a comprehensive walk-through of a recruitment and onboarding exercise for a “Regulatory & QA Associate” role at a medical-device consultancy (DeviceEdge). It consists of two parts: short-answer questions about general recruitment practices and a three-part applied assessment (Tasks 2 & 3).
+
+1. Effective Feedback  
+   • Deliver feedback by email—professional, policy-compliant, unambiguous, honest, and constructive.  
+   • Tie unsuccessful feedback to job description and observed performance; highlight positives and areas for improvement.
+
+2. Key Employment-Law References  
+   • Fair Work Act 2009 (Cth): minimum standards, awards, unfair dismissal.  
+   • Australian Human Rights Commission Act 1986: prohibits discrimination.  
+   • EEO Principles/NSW Anti-Discrimination Act 1977: equal opportunity.  
+   • Privacy Act 1988: protects candidate personal data.  
+   • AS 4811:2022 Workforce Screening: guidelines for background checks.
+
+3. Vacancy Advertising Channels  
+   • Technology-based: LinkedIn, company website, intranet, Seek, industry portals (e.g. AusMedtech).  
+   • Non-tech: network events, employee referrals, community notice boards, print media, recruitment agencies.
+
+4. Alternative Selection Tools  
+   • Role-plays, reference checks, aptitude (cognitive) tests, job-knowledge assessments, simulations.
+
+5. Interview Techniques  
+   • Candidate introduction (build rapport), interview panels (reduce bias), active listening, asking identical lead questions.
+
+6. Task 2: Defining the Regulatory & QA Associate Role  
+   • Requirements: 3+ years QA/RA in medical devices; ISO 13485; TGA & sponsor/regulatory submissions; auditing; strong communication and computer literacy.  
+   • Justification email to accountant (projected revenue vs. salary cost).  
+   • Job description covering: business overview, purpose, accountabilities, challenges, essential requirements, capabilities, and reporting line.  
+   • Sourcing strategy beyond job boards: professional networks (AusBiotech, ARPs), LinkedIn ads, industry associations.
+
+7. Task 3: Screening, Interviewing & Selection  
+   • Initial screening via AI (LLM resume parsing with keywords), then manual shortlist of top 10.  
+   • Interview stages: casual welcome, formal Q&A (behavioural & technical), scenario/role-play, candidate questions, closing.  
+   • Sample questions include handling compliance issues, regulatory education of clients, multi-project management, device-registration process.  
+   • Skills test: draft or critique a real-world device registration submission.  
+   • Scoring rubric with weighted categories (behavioural, regulatory knowledge, QMS, communication, technical); top three proceed to reference checks and final ranking by team fit.
+
+8. Feedback & Communication Templates  
+   • Rejection email, conditional-offer email (pending references), referee request, accountant recommendation memo, formal offer letter (with contract attachment, response deadlines, start date).
+
+9. Onboarding Plan  
+   • Administrative set-up: payroll, TFN, superannuation choice, ID checks.  
+   • First-week schedule: Day 1 orientation & policies (WHS, IT, privacy), Days 2–3 role-specific training (QMS, TGA eBS, audit procedures), Day 4 practical project work and role-play, Day 5 wrap-up with admin completion, goal-setting, and social welcome.
+
+Overall, the student demonstrates end-to-end recruitment design: legal compliance, communication best practices, multi-channel sourcing, objective assessment, candidate management, and structured onboarding.

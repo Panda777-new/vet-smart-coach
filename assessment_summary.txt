@@ -1,0 +1,21 @@
+--- Summary for Chunk 1 ---
+- **Full Name**: Avul Pakir Jainulabdeen Abdul Kalam
+- **Common Name**: Abdul Kalam
+- **Date of Birth**: 15 October 1931
+- **Date of Death**: 27 July 2015
+- **Nationality**: Indian
+- **Profession**: Aerospace scientist and statesman
+- **Presidency**: President of India from 25 July 2002 to 25 July 2007
+- **Prime Ministers during Presidency**: Atal Bihari Vajpayee, Manmohan Singh
+- **Vice Presidents during Presidency**: Krishan Kant, Bhairon Singh Shekhawat
+- **Birthplace**: Rameswaram, Tamil Nadu
+- **Education**: Studied physics and aerospace engineering
+- **Career**:
+  - Worked at Defence Research and Development Organisation (DRDO)
+  - Worked at Indian Space Research Organisation (ISRO)
+  - Known as the "Missile Man of India" for his work on ballistic missile and launch vehicle technology
+  - Played a key role in Pokhran-II nuclear tests in 1998
+- **Presidential Election**: Elected with support from Bharatiya Janata Party and Indian National Congress
+- **Nickname as President**: "People's President"
+- **Post-Presidency Activities**: Engaged in teaching, writing, and public service
+
